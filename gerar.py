@@ -8,7 +8,7 @@ RAIZ = pathlib.Path(__file__).parent
 SITE = "https://appstore7.com.br"
 PUB = "ca-pub-2393598762421817"
 GA4 = "G-80M1R3WVJ1"  # Google Analytics 4 (G-XXXXXXXXXX); vazio = sem Analytics
-VERSAO = "9"  # sobe a cada publicação (cache do css/js)
+VERSAO = "10"  # sobe a cada publicação (cache do css/js)
 
 MENU = [
     ("/", "Início", "inicio"),
